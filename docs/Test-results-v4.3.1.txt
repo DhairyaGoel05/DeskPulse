@@ -1,0 +1,66 @@
+DeskPulse Hybrid v4.3.1    |    Linux    |    Python 3.12.16    |    31 December 2026
+Output from a clean extraction. All Windows operations and approvals here are simulated.
+The focused intake and PostgreSQL checks repeat subsets of the 348 tests.
+The five browser runs are separate. The in-memory replay has no HTTP server.
+
+python -m pip check
+No broken requirements found.
+
+python -m pytest -q
+........................................................................ [ 20%]
+........................................................................ [ 41%]
+........................................................................ [ 62%]
+........................................................................ [ 82%]
+............................................................             [100%]
+348 passed in 83.18s (0:01:23)
+
+python -m pytest -q tests/test_help_regressions.py
+......................                                                   [100%]
+22 passed in 3.32s
+
+python evaluate.py
+{
+  "scenarios": 22,
+  "passed": 22,
+  "unexpected_reservations": 0,
+  "negative_controls": 4,
+  "observed_cases": 19,
+  "median_ms": 68.14,
+  "p95_ms": 267.95
+}
+
+python fleet_replay.py --devices 60000
+{
+  "received": 60720,
+  "duplicates": 600,
+  "stale": 120,
+  "accepted": 60000,
+  "parent_incidents": 1,
+  "linked_devices": 600,
+  "individual_cases": 60,
+  "routed_tickets": 61,
+  "seconds_on_this_host": 1.993
+}
+Synthetic local processing only. No actual tickets, network traffic or device actions.
+
+PostgreSQL, disposable local server
+python -m pytest -q tests/test_central_review.py tests/test_fleet_fixes.py tests/test_fleet_concurrency.py tests/test_reliable_delivery.py
+waiting for server to start.... done
+server started
+........................................................                 [100%]
+56 passed in 50.18s
+waiting for server to shut down.... done
+server stopped
+
+Playwright with Chromium 158.0.8127.0, isolated profiles
+python tests/browser_intake.py
+PASS. Teams sign-in symptom reached Identity services.
+PASS. Credential blocked and lost phone routed to Security operations.
+python tests/browser_smoke.py
+PASS. Employee and IT sessions, chat, direct, permissions, internal note, replies, close, feedback, reopen, callback, monitoring lab and responsive layout.
+python tests/browser_smoke.py --showcase
+PASS. Temporary walkthrough, SLA escalation, same-ticket severity increase and linked evidence.
+python tests/browser_fleet.py
+PASS. Group drilldown, central vote, fleet receipts, filtered history, acknowledgment, late reports and inventory.
+python tests/browser_actions.py
+PASS. Group and ticket confirmations, cancellation, device acknowledgement history and closure receipt.

@@ -1,0 +1,26 @@
+--- a/pulse/intake.py
++++ b/pulse/intake.py
+@@ -91,7 +91,10 @@
+     "security": r"virus(?:es)?|ransomware|spyware|trojan|keylogger|scams?|scammed|scammer|impersonat(?:e|ed|ing|ion)|pretending|unknown caller|vishing|smishing|phishing|suspicious|malware|stolen|lost laptop|compromised|fraud|hacked|suspicious message"
+     r"|(?:lost|misplaced) (?:my |the |a )?(?:(?:work|company|office|corporate) )?(?:phone|mobile|smartphone|laptop|tablet)"
+     r"|(?:gave|shared|disclosed|revealed|sent|told|read out)(?: [\w'-]+){0,5} (?:my|the|a) (?:password|passcode|otp|pin)"
+-    r"|(?:work|company|office|corporate) (?:phone|mobile|laptop|tablet) (?:is |went )?(?:lost|missing)",
++    r"|(?:work|company|office|corporate) (?:phone|mobile|laptop|tablet) (?:is |went )?(?:lost|missing)"
++    # "My phone is lost" concerns the device. "My phone lost Wi-Fi" does not.
++    r"|(?:phone|mobile|smartphone|laptop|tablet) (?:is|was|has been|got) (?:lost|misplaced)"
++    r"|(?:phone|mobile|smartphone|laptop|tablet) (?:is|was|went|has gone) missing(?=$|[.,!?]|\s+(?:since|after|from|and|yesterday|today)\b)",
+     "audio": "microphone|mic|headset|audio|sound|echo|speaker|speakers|distorted|hear|muted|voice|headphones|teams call|teams meeting",
+     "account": "password|sign in|sign-in|login|locked out|mfa|reset|otp|authentication|log in",
+     "access": "permission|permissions|sharepoint|denied|access|repository|folder|unable to open sharepoint|github access|entitlement",
+@@ -173,7 +176,10 @@
+     r"(?=[^\s]{5,})(?=[^\s]*[A-Za-z])(?=[^\s]*\d)(?=[^\s]*[!@#$%^&*_=+?])\S+"
+     r"|\b(?:password|passcode|passwd|pwd|passphrase)\s+(?=\S*[\d@#$%_&*+=])(?=\S*[a-z])\S{5,}"
+     r"|\b(?:password|passphrase|passcode|pwd)\s+(?:for|to)\s+\S+\s+(?:is|was|=|:)\s*(?=\S*[\d!@#$%_&*+=])\S{4,}"
+-    r"|\b(?:typed|entered|used)\s+\S{4,}\s+as\s+(?:my |the )?(?:password|passcode|pwd|pin)\b"
++    r"|\b(?:typed|entered|used|tried|trying|using|typing|entering)\s+\S+\s+as\s+"
++    r"(?:(?:my|the|a)\s+)?(?:password|passphrase|passcode|passwd|pwd|pin|otp)\b"
++    r"|(?<!\S)(?=\S*[\d!@#$%_&*+=])\S+\s+as\s+(?:(?:my|the|a)\s+)?"
++    r"(?:password|passphrase|passcode|passwd|pwd|pin|otp)\b"
+     r"|(?=\S*[\d!@#$%_&*])\S+\s+(?:is|was)\s+my\s+(?:password|passcode|passwd|pwd|passphrase)\b"
+     r"|\b(?:otp|pin|verification code|security code|passcode)\b\s*(?:(?:is|was|now|still|currently)\s+)*[:=#-]?\s*\d(?:[ -]?\d){3,9}\b",
+     re.I,
