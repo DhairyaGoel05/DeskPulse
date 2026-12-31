@@ -22,7 +22,7 @@ This case used local approval and the optional model. In an earlier trial Window
 
 1. Use only a Windows 11 lab VM you control. Save your work. Confirm that Windows Search is running with automatic startup, that boot completed at least ten minutes ago and that you can restore the service using existing permissions. If Windows policy disables Search, leave it alone. Never interrupt a company machine.
 2. If a start was attempted within 24 hours, wait for the cooldown. Preserve the original data and case history. Keep the freeze, competing-incident checks and permission checks in force.
-3. Close any other DeskPulse process. Extract the ZIP into a fresh working folder. Follow Setup.cmd and the optional private AI configuration in the README. From that folder run the command below. Leave off --ai for a rules-only run. Never include a key in the command or a screenshot.
+3. Close any other DeskPulse process. Extract the ZIP into a fresh working folder. Follow Setup.cmd and the optional private AI configuration in the user guide. From that folder run the command below. Leave off --ai for a rules-only run. Never include a key in the command or a screenshot.
 
 ~~~powershell
 .\.venv\Scripts\python.exe run.py --no-examples --enable-search --ai
