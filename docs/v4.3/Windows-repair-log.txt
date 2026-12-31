@@ -1,0 +1,27 @@
+﻿DeskPulse v4.3 real repair test, second try
+13:28:52  Administrator: True
+13:28:53  Windows Search before the test: Running
+13:28:53  Started DeskPulse v4.3: real monitoring, Search repair allowed, AI on
+13:28:57  Earlier case is 'review'. Waiting for normal readings
+13:29:25  The PC is healthy. No active case
+13:30:17  Reading before the fault: CPU 16.93%, memory 72.91%, free 30.21 GiB, Search Running, gaps []
+13:30:55  FAULT CREATED. Windows Search is now: Stopped
+13:32:24  DETECTED: Windows Search stopped. WSearch is stopped with automatic startup on 2 checks after the 10-minute boot grace period.
+13:32:24  WAITING FOR APPROVAL in the IT page (5 minutes)
+13:33:03  Windows Search changed: Stopped -> Running
+13:33:36  RESULT: recovered. Verified by two probes. AI tokens: 1405
+    13:32:19 Supervisor: Reliability investigation selected. P3 • Windows Search stopped
+    13:32:21 Diagnostics: Model hypothesis service. MCP reads: search_configuration, resource_snapshot, event_window
+    13:32:22 Reliability agent: Search is configured for automatic startup but twice observed stopped. Check maintenance intent.
+    13:32:24 Planner: Confirm that Search was not intentionally stopped for maintenance.. Planner recommended the supported capability. KB-101 • start_search
+    13:32:24 Guardrails: Awaiting one-time approval
+    13:32:40 Operator: Approval confirmed for one attempt
+    13:32:56 Executor: Committed unique attempt before performing the action.
+    13:33:03 Executor: Start requested
+    13:33:19 Verifier: Probe 1/2 • Running + local index query • passed
+    13:33:35 Verifier: Probe 2/2 • Running + local index query • passed
+    13:33:35 Recovery: Two probes passed. Watch for recurrence inside 24 hours.
+13:33:36  Windows Search after the test: Running
+13:33:36  REPAIR TEST FINISHED
+13:34:37  Closed DeskPulse
+13:34:37  ALL DONE

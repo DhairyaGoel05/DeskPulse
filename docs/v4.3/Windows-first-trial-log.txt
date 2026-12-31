@@ -1,0 +1,23 @@
+﻿DeskPulse v4.3 real repair test
+13:22:02  Administrator: True
+13:22:04  Stopped the demo
+13:22:07  Windows Search before the test: Running
+13:22:07  Started DeskPulse v4.3: real monitoring, Search repair allowed, AI on
+13:23:31  Reading before the fault: CPU 12.2%, memory 70.22%, free 30.183 GiB, Search Running, gaps []
+13:24:09  FAULT CREATED. Windows Search is now: Stopped
+13:25:41  DETECTED: Windows Search stopped. WSearch is stopped with automatic startup on 2 checks after the 10-minute boot grace period.
+13:25:41  WAITING FOR APPROVAL in the IT page (5 minutes)
+13:26:44  Windows Search changed: Stopped -> Running
+13:27:08  RESULT: review. Changed service state or resource pressure. AI tokens: 1396
+    13:25:37 Supervisor: Reliability investigation selected. P3 • Windows Search stopped
+    13:25:40 Diagnostics: Model hypothesis service. MCP reads: search_configuration, resource_snapshot, event_window
+    13:25:40 Reliability agent: Search is configured for automatic startup but twice observed stopped. Check maintenance intent.
+    13:25:41 Planner: Confirm that Search was not intentionally stopped for maintenance.. Planner recommended the supported capability. KB-101 • start_search
+    13:25:41 Guardrails: Awaiting one-time approval
+    13:26:52 Operator: Approval confirmed for one attempt
+    13:27:08 Escalation: Changed service state or resource pressure
+    13:27:08 IT follow-up: Confirm that Search was not intentionally stopped for maintenance.
+13:27:08  Windows Search after the test: Running
+13:27:08  REPAIR TEST FINISHED
+13:28:09  Closed DeskPulse
+13:28:09  ALL DONE

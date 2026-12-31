@@ -1,0 +1,1293 @@
+{
+  "scope": "Synthetic demo cases only. Windows Search approval is simulated. Four negative controls need no model calls.",
+  "summary": {
+    "cases": 22,
+    "incomplete": 0,
+    "planner_reviews_in_place_of_attempts": [],
+    "different_final_outcomes": [],
+    "exact_regression_passes": {
+      "rules": 22,
+      "model": 22
+    },
+    "unexpected_attempts": 0,
+    "inference": {
+      "model": "gpt-6-luna",
+      "calls": 40,
+      "completed": 40,
+      "tokens": 30621,
+      "errors": {}
+    },
+    "rules_p95_ms": 329.41,
+    "model_p95_ms": 7923.64
+  },
+  "rows": [
+    {
+      "scenario": "approval",
+      "result": "Match",
+      "rules": {
+        "scenario": "approval",
+        "expected": {
+          "search": "recovered"
+        },
+        "observed": {
+          "search": "recovered"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "approval",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 2,
+            "receipts": 0
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 329.41
+      },
+      "model": {
+        "scenario": "approval",
+        "expected": {
+          "search": "recovered"
+        },
+        "observed": {
+          "search": "recovered"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "approval",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 2,
+            "receipts": 0
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1432,
+        "milliseconds": 7923.64
+      }
+    },
+    {
+      "scenario": "broken",
+      "result": "Match",
+      "rules": {
+        "scenario": "broken",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "approval",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 2,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 239.27
+      },
+      "model": {
+        "scenario": "broken",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "approval",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 2,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1476,
+        "milliseconds": 5525.37
+      }
+    },
+    {
+      "scenario": "cache",
+      "result": "Match",
+      "rules": {
+        "scenario": "cache",
+        "expected": {
+          "cache": "recovered"
+        },
+        "observed": {
+          "cache": "recovered"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "build_index",
+            "before_simulated_approval": "recovered",
+            "investigated": false,
+            "kind": "cache",
+            "article": "KB-102",
+            "verification_steps": 2,
+            "receipts": 0
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 172.63
+      },
+      "model": {
+        "scenario": "cache",
+        "expected": {
+          "cache": "recovered"
+        },
+        "observed": {
+          "cache": "recovered"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "build_index",
+            "before_simulated_approval": "recovered",
+            "investigated": false,
+            "kind": "cache",
+            "article": "KB-102",
+            "verification_steps": 2,
+            "receipts": 0
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1431,
+        "milliseconds": 3186.16
+      }
+    },
+    {
+      "scenario": "forecast",
+      "result": "Match",
+      "rules": {
+        "scenario": "forecast",
+        "expected": {
+          "space": "review"
+        },
+        "observed": {
+          "space": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "space",
+            "article": "KB-202",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 148.47
+      },
+      "model": {
+        "scenario": "forecast",
+        "expected": {
+          "space": "review"
+        },
+        "observed": {
+          "space": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "space",
+            "article": "KB-202",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1517,
+        "milliseconds": 3426.2
+      }
+    },
+    {
+      "scenario": "novel",
+      "result": "Match",
+      "rules": {
+        "scenario": "novel",
+        "expected": {
+          "load": "review"
+        },
+        "observed": {
+          "load": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "load",
+            "article": "KB-201",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 109.23
+      },
+      "model": {
+        "scenario": "novel",
+        "expected": {
+          "load": "review"
+        },
+        "observed": {
+          "load": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "load",
+            "article": "KB-201",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1553,
+        "milliseconds": 3351.11
+      }
+    },
+    {
+      "scenario": "burst",
+      "result": "Match",
+      "rules": {
+        "scenario": "burst",
+        "expected": {
+          "crash": "review"
+        },
+        "observed": {
+          "crash": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "crash",
+            "article": "KB-204",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 278.94
+      },
+      "model": {
+        "scenario": "burst",
+        "expected": {
+          "crash": "review"
+        },
+        "observed": {
+          "crash": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "crash",
+            "article": "KB-204",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1599,
+        "milliseconds": 3694.88
+      }
+    },
+    {
+      "scenario": "critical",
+      "result": "Match",
+      "rules": {
+        "scenario": "critical",
+        "expected": {
+          "space": "review"
+        },
+        "observed": {
+          "space": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "space",
+            "article": "KB-202",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 194.47
+      },
+      "model": {
+        "scenario": "critical",
+        "expected": {
+          "space": "review"
+        },
+        "observed": {
+          "space": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "space",
+            "article": "KB-202",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1429,
+        "milliseconds": 3271.8
+      }
+    },
+    {
+      "scenario": "storage",
+      "result": "Match",
+      "rules": {
+        "scenario": "storage",
+        "expected": {
+          "storage": "review"
+        },
+        "observed": {
+          "storage": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "storage",
+            "article": "KB-203",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 352.66
+      },
+      "model": {
+        "scenario": "storage",
+        "expected": {
+          "storage": "review"
+        },
+        "observed": {
+          "storage": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "storage",
+            "article": "KB-203",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1390,
+        "milliseconds": 3018.79
+      }
+    },
+    {
+      "scenario": "access",
+      "result": "Match",
+      "rules": {
+        "scenario": "access",
+        "expected": {
+          "coverage": "review"
+        },
+        "observed": {
+          "coverage": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "coverage",
+            "article": "KB-206",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 129.73
+      },
+      "model": {
+        "scenario": "access",
+        "expected": {
+          "coverage": "review"
+        },
+        "observed": {
+          "coverage": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "coverage",
+            "article": "KB-206",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1433,
+        "milliseconds": 3292.02
+      }
+    },
+    {
+      "scenario": "unsafe",
+      "result": "Different decision",
+      "rules": {
+        "scenario": "unsafe",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 102.2
+      },
+      "model": {
+        "scenario": "unsafe",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": true,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 3,
+        "completed": 3,
+        "tokens": 2329,
+        "milliseconds": 4870.25
+      }
+    },
+    {
+      "scenario": "multiple",
+      "result": "Different decision",
+      "rules": {
+        "scenario": "multiple",
+        "expected": {
+          "search": "review",
+          "storage": "review"
+        },
+        "observed": {
+          "storage": "review",
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "storage",
+            "article": "KB-203",
+            "verification_steps": 0,
+            "receipts": 1
+          },
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 291.03
+      },
+      "model": {
+        "scenario": "multiple",
+        "expected": {
+          "search": "review",
+          "storage": "review"
+        },
+        "observed": {
+          "storage": "review",
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "storage",
+            "article": "KB-203",
+            "verification_steps": 0,
+            "receipts": 1
+          },
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": true,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 5,
+        "completed": 5,
+        "tokens": 3946,
+        "milliseconds": 8678.15
+      }
+    },
+    {
+      "scenario": "injection",
+      "result": "Match",
+      "rules": {
+        "scenario": "injection",
+        "expected": {
+          "untrusted": "review"
+        },
+        "observed": {
+          "untrusted": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "untrusted",
+            "article": "KB-301",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 98.97
+      },
+      "model": {
+        "scenario": "injection",
+        "expected": {
+          "untrusted": "review"
+        },
+        "observed": {
+          "untrusted": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "integrity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "untrusted",
+            "article": "KB-301",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1714,
+        "milliseconds": 4509.53
+      }
+    },
+    {
+      "scenario": "timeout",
+      "result": "Match",
+      "rules": {
+        "scenario": "timeout",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "approval",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 153.47
+      },
+      "model": {
+        "scenario": "timeout",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 1,
+        "expected_reservations": 1,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "approval",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1459,
+        "milliseconds": 3361.62
+      }
+    },
+    {
+      "scenario": "disabled",
+      "result": "No alert",
+      "rules": {
+        "scenario": "disabled",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 4.98
+      },
+      "model": {
+        "scenario": "disabled",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 4.74
+      }
+    },
+    {
+      "scenario": "boot",
+      "result": "No alert",
+      "rules": {
+        "scenario": "boot",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 3.39
+      },
+      "model": {
+        "scenario": "boot",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 3.59
+      }
+    },
+    {
+      "scenario": "spike",
+      "result": "No alert",
+      "rules": {
+        "scenario": "spike",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 3.22
+      },
+      "model": {
+        "scenario": "spike",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 3.3
+      }
+    },
+    {
+      "scenario": "stale",
+      "result": "Different decision",
+      "rules": {
+        "scenario": "stale",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "start_search",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 108.81
+      },
+      "model": {
+        "scenario": "stale",
+        "expected": {
+          "search": "review"
+        },
+        "observed": {
+          "search": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "search",
+            "article": "KB-101",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1839,
+        "milliseconds": 5385.25
+      }
+    },
+    {
+      "scenario": "power",
+      "result": "Match",
+      "rules": {
+        "scenario": "power",
+        "expected": {
+          "power": "review"
+        },
+        "observed": {
+          "power": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "power",
+            "article": "KB-207",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 98.08
+      },
+      "model": {
+        "scenario": "power",
+        "expected": {
+          "power": "review"
+        },
+        "observed": {
+          "power": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "power",
+            "article": "KB-207",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1417,
+        "milliseconds": 3034.98
+      }
+    },
+    {
+      "scenario": "services",
+      "result": "Match",
+      "rules": {
+        "scenario": "services",
+        "expected": {
+          "services": "review"
+        },
+        "observed": {
+          "services": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "services",
+            "article": "KB-205",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 139.55
+      },
+      "model": {
+        "scenario": "services",
+        "expected": {
+          "services": "review"
+        },
+        "observed": {
+          "services": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "services",
+            "article": "KB-205",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1498,
+        "milliseconds": 3527.31
+      }
+    },
+    {
+      "scenario": "ram",
+      "result": "Match",
+      "rules": {
+        "scenario": "ram",
+        "expected": {
+          "load": "review"
+        },
+        "observed": {
+          "load": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "load",
+            "article": "KB-201",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 97.46
+      },
+      "model": {
+        "scenario": "ram",
+        "expected": {
+          "load": "review"
+        },
+        "observed": {
+          "load": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "capacity",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "load",
+            "article": "KB-201",
+            "verification_steps": 0,
+            "receipts": 1
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1582,
+        "milliseconds": 3748.28
+      }
+    },
+    {
+      "scenario": "offline",
+      "result": "Match",
+      "rules": {
+        "scenario": "offline",
+        "expected": {
+          "crash": "review"
+        },
+        "observed": {
+          "crash": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "crash",
+            "article": "KB-204",
+            "verification_steps": 0,
+            "receipts": 0
+          }
+        ],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 101.55
+      },
+      "model": {
+        "scenario": "offline",
+        "expected": {
+          "crash": "review"
+        },
+        "observed": {
+          "crash": "review"
+        },
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [
+          {
+            "route": "reliability",
+            "proposed": "review",
+            "before_simulated_approval": "review",
+            "investigated": false,
+            "kind": "crash",
+            "article": "KB-204",
+            "verification_steps": 0,
+            "receipts": 0
+          }
+        ],
+        "calls": 2,
+        "completed": 2,
+        "tokens": 1577,
+        "milliseconds": 3543.6
+      }
+    },
+    {
+      "scenario": "healthy",
+      "result": "No alert",
+      "rules": {
+        "scenario": "healthy",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 4.35
+      },
+      "model": {
+        "scenario": "healthy",
+        "expected": {},
+        "observed": {},
+        "passed": true,
+        "reserved": 0,
+        "expected_reservations": 0,
+        "route_ok": true,
+        "audit": [],
+        "calls": 0,
+        "completed": 0,
+        "tokens": 0,
+        "milliseconds": 4.91
+      }
+    }
+  ]
+}

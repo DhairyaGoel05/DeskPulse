@@ -1,0 +1,16 @@
+{
+  "scope": "Single local HTTP process, synthetic device identities, one report each. Enrollment and setup excluded.",
+  "backend": "PostgreSQL",
+  "acknowledged": 600,
+  "devices": 60000,
+  "queue_count": 61,
+  "crash_members": 600,
+  "accepted": 60000,
+  "active": 660,
+  "urgent": 60,
+  "concurrency": 16,
+  "seconds": 243.84,
+  "reports_per_second": 246.06,
+  "p95_ms": 85.4,
+  "ack_history": 600
+}
