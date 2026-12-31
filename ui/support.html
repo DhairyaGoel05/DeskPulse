@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DeskPulse · Support</title>
+    <link rel="stylesheet" href="/ui/support.css" />
+    <script defer src="/ui/support.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <svg viewBox="0 0 36 36" width="35" height="35">
+            <rect width="36" height="36" rx="10" fill="#93e2ce" />
+            <path
+              d="M5 19H11L15 9L20 27L24 16L27 19H31"
+              stroke="#103548"
+              fill="none"
+              stroke-width="2.8"
+              stroke-linejoin="round"
+            /></svg
+          >DeskPulse <span id="product"></span>
+        </div>
+        <nav id="nav" aria-label="Main"></nav>
+        <div class="who" id="role"></div>
+      </div>
+    </header>
+    <div id="status" role="status" hidden></div>
+    <main class="wrap" id="body"><p>Opening your private workspace…</p></main>
+    <footer class="wrap">
+      <span>DeskPulse 4.3.1 &nbsp; · &nbsp; Local pilot</span
+      ><span>Keep passwords, codes and private links out of tickets.</span>
+    </footer>
+    <dialog id="confirm">
+      <form method="dialog">
+        <h2 id="dtitle"></h2>
+        <p id="dtext"></p>
+        <div class="actions">
+          <button value="cancel">Cancel</button
+          ><button class="primary" value="ok">Confirm</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

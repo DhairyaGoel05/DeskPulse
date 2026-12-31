@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DeskPulse · Fleet operations</title>
+    <link rel="stylesheet" href="/ui/support.css" />
+    <script defer src="/ui/fleet.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <div class="brand">
+          <svg viewBox="0 0 36 36" width="35" height="35">
+            <rect width="36" height="36" rx="10" fill="#93e2ce" />
+            <path
+              d="M5 19H11L15 9L20 27L24 16L27 19H31"
+              fill="none"
+              stroke="#103548"
+              stroke-width="2.8"
+              stroke-linejoin="round"
+            /></svg
+          >DeskPulse <span>FLEET OPERATIONS</span>
+        </div>
+        <div class="who">Central IT</div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="demo" class="preview" hidden>
+        Temporary demonstration · Synthetic clients reporting to a local server
+      </div>
+      <div class="between head">
+        <div>
+          <h1>Fleet health</h1>
+          <p id="summary">Connecting to the fleet service…</p>
+        </div>
+        <button id="refresh">Refresh</button>
+      </div>
+      <div id="notice" class="preview" role="status" hidden></div>
+      <div id="error" class="preview" role="alert" hidden></div>
+      <div class="stats" id="stats"></div>
+      <section class="card">
+        <div class="between">
+          <div>
+            <h2 id="subject">Incidents</h2>
+            <p id="groups"></p>
+          </div>
+          <small id="stamp"></small>
+        </div>
+        <form class="filters topgap" id="search">
+          <input
+            aria-label="Device ID"
+            id="device"
+            placeholder="Exact device ID, e.g. LAB-0001"
+            maxlength="48"
+            autocomplete="off"
+          />
+          <select aria-label="View" id="mode">
+            <option value="active">Active incidents</option>
+            <option value="history">Include cleared</option>
+            <option value="all">All devices</option>
+            <option value="stale">Late reports</option>
+          </select>
+          <button class="primary" type="submit">Apply filter</button>
+        </form>
+        <button hidden id="backGroup" class="topgap">All incidents</button>
+        <div class="tbl" id="rows"></div>
+        <div class="between topgap">
+          <button id="prev">Previous</button><small id="page"></small
+          ><button id="next">Next</button>
+        </div>
+      </section>
+      <section id="reviews" class="card topgap" hidden>
+        <div class="between">
+          <h2>Windows Search reviews</h2>
+          <small id="reviewNote"></small>
+        </div>
+        <p>
+          One start of WSearch on the named device. The endpoint checks
+          permissions, current readings and policy again before attempting a
+          repair.
+        </p>
+        <div id="approvals"></div>
+        <div class="between topgap">
+          <button id="backReviews">Previous reviews</button>
+          <button id="moreReviews">Next reviews</button>
+        </div>
+      </section>
+      <section id="eventTickets" class="card topgap" hidden>
+        <div class="between">
+          <h2>Event tickets awaiting closure</h2>
+          <small>Central IT</small>
+        </div>
+        <p>
+          These events have gone quiet. Their support deadlines continue until
+          IT resolves them. Close only after investigating. The PC must send a
+          fresh reading and confirm closure, which can take up to one heartbeat.
+        </p>
+        <div id="ticketList"></div>
+        <div class="between topgap">
+          <button id="backTickets">Previous tickets</button>
+          <button id="moreTickets">Next tickets</button>
+        </div>
+      </section>
+      <section id="history" class="card topgap" hidden></section>
+      <p class="topgap hint">
+        Select a device ID to review its history. Acknowledging a case records
+        that IT has seen it. A missing heartbeat leaves its last known incidents
+        open.
+      </p>
+    </main>
+    <footer class="wrap">
+      <span>DeskPulse 4.3.1 · Fleet service</span
+      ><span>Device reporting and scoped IT review</span>
+    </footer>
+  </body>
+</html>

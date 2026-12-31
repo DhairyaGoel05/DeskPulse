@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>DeskPulse AI • Endpoint operations</title>
+    <link rel="stylesheet" href="/ui/style.css" />
+    <script defer src="/ui/app.js"></script>
+  </head>
+  <body>
+    <aside id="rail">
+      <div class="brand">
+        <svg width="34" height="34" viewBox="0 0 36 36">
+          <rect width="36" height="36" rx="10" fill="#8de1cc" />
+          <path
+            d="M5 19H11L15 9L20 27L24 16L27 19H31"
+            stroke="#0e2c3e"
+            stroke-width="2.6"
+            fill="none"
+            stroke-linejoin="round"
+          /></svg
+        >DeskPulse <span>AI</span>
+      </div>
+      <a href="/desk" class="navitem">← IT support queue</a>
+      <nav id="nav"></nav>
+      <section class="rails">
+        <div id="railstatus"></div>
+        <div class="hair"></div>
+        <small>Single operator · Local pilot</small><br /><small
+          >DeskPulse 4.3.1</small
+        >
+      </section>
+    </aside>
+    <main>
+      <header>
+        <div class="row">
+          <span class="label">Endpoint operations</span
+          ><span id="status"></span>
+        </div>
+        <div class="row">
+          <button data-do="refresh" id="refresh">Refresh</button
+          ><button data-do="freeze" id="freeze">Freeze actions</button>
+        </div>
+      </header>
+      <div id="body" aria-live="polite">
+        <div class="card">Connecting to the local engine…</div>
+      </div>
+    </main>
+    <dialog id="confirm">
+      <form method="dialog">
+        <h2 id="dtitle"></h2>
+        <p id="dtext"></p>
+        <div class="row end">
+          <button value="cancel">Cancel</button
+          ><button id="dyes" value="yes" class="primary">Confirm</button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
